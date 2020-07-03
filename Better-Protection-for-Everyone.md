@@ -17,3 +17,4 @@ Handmade masks and procedure masks allow particles to exit because these masks d
 2.
 
 ### Share Your Results
+Now that you've improved your mask, let others know that they can do the same. Take a photo and share your results with **#MasterYourPPE**. If you adapted our design, we are even more excited to see your approach, and we will highlight some of your designs at [MasterYourPPE.com](https://www.MasterYourPPE.com)
