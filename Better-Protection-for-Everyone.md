@@ -16,7 +16,7 @@ Download the mask frame template [here](https://github.com/dickansj/MasterYourPP
 ![Mask Frame Template](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-template.png)
 
 ### Mask Frame Construction
-1. Find some 12-gage solid-core copper wire and cut a 12 inch length. Use wire cutters, or use scissors to score the wire then bend it back and forth until it breaks.
+1. Find some 12-gauge solid-core copper wire and cut a 12 inch length. Use wire cutters, or use scissors to score the wire then bend it back and forth until it breaks.
 2. Bend the ends of the wire into 1/2 inch loops (for safety).  This will take up about 1 inch of length at each end.  Use long-nose pliers, or a pen cap, or a small tube, or the spaces in a fork to bend the wire.
 3. On a flat surface, like a table, bend the wire into a hexagon shape but with only five sides, leaving the top of the shape open.  Try to make each side of the hexagon about 2 inches long.  You can print the template above to full scale to help you with the wire bending.
 4. Bend the shape slightly inwards toward your face about 1 inch from the looped ends.  This will push the mask material down next to your nose to stop leaks.
