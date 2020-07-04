@@ -1,7 +1,3 @@
-**Here are some simple steps you can take to improve your protection from disease using readily available supplies.**
-
-## Improve Your Mask
-
 Handmade masks and procedure masks allow particles to exit because these masks do not create a strong seal on the face. But you can make your mask more effective at trapping particles by forming a **mask frame** to maintain the seal of your mask. No more foggy glasses, either!
 
 ### Mask Frame Materials
