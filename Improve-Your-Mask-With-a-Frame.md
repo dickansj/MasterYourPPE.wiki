@@ -23,5 +23,9 @@ Download the mask frame template with instructions [here](https://github.com/dic
 
 **Tips:** Pull out a bit of mask material in front of your mouth for breathing comfort. The mask and frame should be comfortable to wear for about 2 hours. Find a safe place to remove your mask and give your face a few minutes to breathe and recover. 
 
+**Side View:**
+
+![Mask Frame Side View](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-side-view.png)
+
 ### Share your results, or share other thoughts on PPE
 Now that you've improved your mask, let others know that they can do the same. Take a photo and share your results with **#MasterYourPPE**. If you adapted our design, we are excited to see your approach, and we'll highlight some of your designs at [MasterYourPPE.com](https://www.MasterYourPPE.com). We are also interested to hear your feedback on the process and your thoughts on PPE; you can contact us [here](https://www.masteryourppe.com/#contact).
