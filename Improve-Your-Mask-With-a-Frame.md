@@ -1,7 +1,7 @@
 Handmade masks and procedure masks allow particles to exit because these masks do not create a strong seal on the face. But you can make your mask more effective at trapping particles by forming a **mask frame** to maintain the seal of your mask. No more foggy glasses, either!
 
 
-<a href="https://youtu.be/KZgRVWYM7rY" target="_blank"><img class="img-fluid" src="https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/maskframevidsm.png?raw=true"></a>
+<a href="https://youtu.be/kpPfyq7r8vA" target="_blank"><img class="img-fluid" src="https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/maskframevidsm.png?raw=true"></a>
 
 
 ### Mask Frame Materials
