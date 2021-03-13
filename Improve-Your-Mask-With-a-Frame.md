@@ -1,7 +1,7 @@
 Handmade masks and procedure masks allow particles to exit because these masks do not create a strong seal on the face. But you can make your mask more effective at trapping particles by forming a **mask frame** to maintain the seal of your mask. No more foggy glasses, either!
 
 
-<a href="https://youtu.be/kpPfyq7r8vA" target="_blank"><img class="img-fluid" src="https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/maskframevidsm.png?raw=true"></a>
+<a href="https://youtu.be/kpPfyq7r8vA" target="_blank"><img class="img-fluid" src="https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/maskframevidsm-crunch.png?raw=true"></a>
 
 
 ### Mask Frame Materials
@@ -13,7 +13,7 @@ Handmade masks and procedure masks allow particles to exit because these masks d
 ### Template
 Download the mask frame template with instructions [here](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/Mask%20Frame%20Template.pdf).
 
-![Mask Frame Template](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-template.png)
+![Mask Frame Template](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-template-crunch.png)
 
 ### Mask Frame Construction
 1. Cut a 12 inch length of 12-gauge solid-core copper wire. Use wire cutters, or use scissors to score the wire then bend it back and forth until it breaks. 
@@ -29,7 +29,7 @@ Download the mask frame template with instructions [here](https://github.com/dic
 
 **Side View:**
 
-![Mask Frame Side View](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-side-view.png)
+![Mask Frame Side View](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-side-view-crunch.png)
 
 ### Share your results, or share other thoughts on PPE
 Now that you've improved your mask, let others know that they can do the same. Take a photo and share your results with **#MasterYourPPE**. If you adapted our design, we are excited to see your approach, and we'll highlight some of your designs at [MasterYourPPE.com](https://www.MasterYourPPE.com). We are also interested to hear your feedback on the process and your thoughts on PPE; you can contact us [here](https://www.masteryourppe.com/#contact).
