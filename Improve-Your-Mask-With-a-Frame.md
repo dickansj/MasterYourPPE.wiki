@@ -32,4 +32,4 @@ Download the mask frame template with instructions [here](https://github.com/dic
 ![Mask Frame Side View](https://github.com/dickansj/MasterYourPPE/blob/master/assets/wiki/frame-side-view-crunch.png)
 
 ### Share your results, or share other thoughts on PPE
-Now that you've improved your mask, let others know that they can do the same. Take a photo and share your results with **#MasterYourPPE**. If you adapted our design, we are excited to see your approach, and we'll highlight some of your designs at [MasterYourPPE.com](https://www.MasterYourPPE.com). We are also interested to hear your feedback on the process and your thoughts on PPE; you can contact us [here](https://www.masteryourppe.com/#contact).
+Now that you've improved your mask, let others know that they can do the same. Take a photo and share your results with **#MyPPE**. If you adapted our design, we are excited to see your approach, and we'll highlight some of your designs at [MasterYourPPE.com](https://www.MasterYourPPE.com). We are also interested to hear your feedback on the process and your thoughts on PPE; you can contact us [here](https://www.masteryourppe.com/#contact).
